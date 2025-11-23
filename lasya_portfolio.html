@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lasya Pothineedi — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#7b61ff;--muted:#6b7280;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0;background:var(--bg);color:#0f172a}
+    header{background:#fff;padding:28px 36px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .brand{font-weight:800;color:var(--accent);font-size:20px}
+    .nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .container{max-width:1100px;margin:36px auto;padding:0 20px}
+    .hero{display:flex;gap:40px;align-items:center}
+    .hero-left{flex:1}
+    .name{font-size:36px;font-weight:800;margin:0}
+    .title{font-size:18px;color:var(--muted);margin:10px 0}
+    .cta{margin-top:18px}
+    .btn{background:var(--accent);color:white;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .contact{margin-top:14px;color:var(--muted)}
+    .hero-right{width:340px;background:linear-gradient(135deg,#fff,#f3f0ff);padding:18px;border-radius:12px;box-shadow:0 10px 30px rgba(123,97,255,0.08)}
+    .section{background:#fff;margin-top:24px;padding:22px;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.04)}
+    h2{margin:0 0 12px 0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .skills-list{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:#f1f5f9;padding:8px 12px;border-radius:999px;font-weight:600;color:#0f172a}
+    .projects .project{border-left:4px solid var(--accent);padding:12px 14px;border-radius:6px;background:#fff;margin-bottom:12px}
+    footer{margin:36px 0;text-align:center;color:var(--muted)}
+    /* responsive */
+    @media (max-width:800px){
+      .hero{flex-direction:column}
+      .grid{grid-template-columns:1fr}
+      .hero-right{width:100%}
+    }
+    /* subtle animations */
+    .fade-in{opacity:0;transform:translateY(12px);animation:fadeUp .6s ease forwards}
+    .fade-in.delay{animation-delay:.12s}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Lasya Pothineedi</div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left fade-in">
+        <h1 class="name">Lasya Sri Priya Pothineedi</h1>
+        <div class="title">AI & Data Science Engineer</div>
+        <p class="contact">Email: <a href="mailto:lasyapothineedi@gmail.com">lasyapothineedi@gmail.com</a> · Mobile: +91-9110710592</p>
+        <div class="cta">
+          <a class="btn" href="/mnt/data/Lasya_Resume_NEW_.pdf" download>Download Resume</a>
+          <a class="btn" style="background:transparent;color:var(--accent);margin-left:12px;border:2px solid var(--accent);" href="#projects">View Projects</a>
+        </div>
+        <p style="margin-top:14px;color:var(--muted);">LinkedIn: <a href="https://www.linkedin.com/in/lasya-pothineedi-aa1087259/" target="_blank">lasya-pothineedi</a></p>
+      </div>
+
+      <aside class="hero-right fade-in delay">
+        <strong>Quick facts</strong>
+        <ul style="margin:12px 0 0 0;padding-left:18px;color:var(--muted)">
+          <li>CGPA: 8.76/10 — Shri Vishnu Engineering College For Women (2022 - 2026)</li>
+          <li>Specialization: AI & Data Science</li>
+          <li>Tools: VS Code, Colab, GitHub</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="about" class="section fade-in delay">
+      <h2>About</h2>
+      <p>AI & Data Science engineer with hands-on experience in data analytics, GenAI, and building smart, user-friendly applications. Passionate about creating practical, data-driven solutions that solve real-world problems.</p>
+    </section>
+
+    <section class="section fade-in">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div>
+          <h3>Programming & Web</h3>
+          <div class="skills-list" style="margin-top:8px">
+            <div class="chip">Python</div>
+            <div class="chip">Java</div>
+            <div class="chip">C</div>
+            <div class="chip">SQL</div>
+            <div class="chip">HTML</div>
+            <div class="chip">CSS</div>
+            <div class="chip">JavaScript</div>
+            <div class="chip">Flask</div>
+          </div>
+        </div>
+        <div>
+          <h3>Data & Tools</h3>
+          <div class="skills-list" style="margin-top:8px">
+            <div class="chip">Data Analytics</div>
+            <div class="chip">Tableau</div>
+            <div class="chip">Power BI</div>
+            <div class="chip">Prompt Engineering</div>
+            <div class="chip">GenAI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects fade-in">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Reelify — Automatic Video-to-Reel Converter</h3>
+        <p>Built a Streamlit application for vertical reel creation with audio extraction, transcription, and captioning. Implemented highlight detection and reel generation logic for social-ready clips.</p>
+      </div>
+
+      <div class="project">
+        <h3>Beyond QWERTY — Voice-Based Form Filling</h3>
+        <p>Created a Python + Flask application enabling speech-based form filling to improve accessibility and speed for users who prefer voice input.</p>
+      </div>
+
+      <div class="project">
+        <h3>College Route Detector using APIs</h3>
+        <p>A Python-based campus navigation system using OpenRouteService API, Folium and Geopy to guide students to classrooms, libraries and other key facilities.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section fade-in">
+      <h2>Internships & Experience</h2>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="padding:12px;border-radius:8px;background:#fff;border-left:4px solid #10b981">
+          <strong>Infosys Springboard</strong> — Oct 2024 – Dec 2024
+          <div style="color:var(--muted);margin-top:6px">Developed a voice-based form-filling application and enhanced programming, problem-solving, and collaboration skills.</div>
+        </div>
+
+        <div style="padding:12px;border-radius:8px;background:#fff;border-left:4px solid #10b981">
+          <strong>AptPath</strong> — Jul 2025 – Aug 2025
+          <div style="color:var(--muted);margin-top:6px">Implemented video-to-reel conversion, automated transcription, and highlight detection features in a Streamlit application.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-in">
+      <h2>Education</h2>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div>
+          <strong>Shri Vishnu Engineering College For Women, Bhimavaram</strong>
+          <div style="color:var(--muted)">Bachelor of Engineering in Artificial Intelligence and Data Science — CGPA: 8.76/10.00 (2022 - 2026)</div>
+        </div>
+        <div>
+          <strong>Aditya Junior College, Bhimavaram</strong>
+          <div style="color:var(--muted)">12th Standard — 92.3% (2022)</div>
+        </div>
+        <div>
+          <strong>Sri Chaitanya School, Bhimavaram</strong>
+          <div style="color:var(--muted)">10th Standard — 96.8% (2020)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-in">
+      <h2>Certifications & Activities</h2>
+      <ul style="color:var(--muted)">
+        <li>Introduction to Data Science With Python - HarvardX</li>
+        <li>Analytics using Tableau - Infosys Springboard</li>
+      </ul>
+      <p style="color:var(--muted)"><strong>Extracurricular:</strong> Group Captain, Event Volunteer, Cultural Fest Participation</p>
+    </section>
+
+    <section id="contact" class="section fade-in">
+      <h2>Contact</h2>
+      <p style="color:var(--muted)">Email: <a href="mailto:lasyapothineedi@gmail.com">lasyapothineedi@gmail.com</a> 
+      <p style="color:var(--muted)">Phone: <a href="Contact to">+91-9110710592</a> 
+      <p style="color:var(--muted)">LinkedIn: <a href="https://www.linkedin.com/in/lasya-pothineedi-aa1087259/" target="_blank">lasya-pothineedi</a></p>
+    </section>
+
+    <footer>
+      Built with ❤️ • Lasya Pothineedi
+    </footer>
+  </main>
+
+  <script>
+    // simple reveal on scroll
+    document.addEventListener('DOMContentLoaded',()=>{
+      const elems = document.querySelectorAll('.fade-in');
+      const obs = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{if(e.isIntersecting){e.target.style.animationPlayState='running';e.target.classList.remove('fade-in')}})
+      },{threshold:.12});
+      elems.forEach(el=>{obs.observe(el)});
+    });
+  </script>
+</body>
+</html>
